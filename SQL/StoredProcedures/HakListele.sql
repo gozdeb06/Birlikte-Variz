@@ -1,0 +1,5 @@
+CREATE PROCEDURE HakListele
+AS
+BEGIN
+SELECT * FROM KadinHaklari
+END

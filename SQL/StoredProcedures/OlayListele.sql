@@ -1,0 +1,5 @@
+CREATE PROCEDURE OlayListele
+AS
+BEGIN
+SELECT * FROM Olaylar
+END
