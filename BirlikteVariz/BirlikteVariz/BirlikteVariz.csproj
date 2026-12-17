@@ -70,6 +70,12 @@
     <Compile Include="FrmHaklar.Designer.cs">
       <DependentUpon>FrmHaklar.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmHosgeldiniz.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHosgeldiniz.Designer.cs">
+      <DependentUpon>FrmHosgeldiniz.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmIstatistikler.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -102,6 +108,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmHaklar.resx">
       <DependentUpon>FrmHaklar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmHosgeldiniz.resx">
+      <DependentUpon>FrmHosgeldiniz.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmIstatistikler.resx">
       <DependentUpon>FrmIstatistikler.cs</DependentUpon>
