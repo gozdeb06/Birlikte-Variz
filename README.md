@@ -6,7 +6,7 @@ Birlikte Varız, kadın hakları, toplumsal farkındalık ve dayanışmayı dest
 
 Yönetim Bilişim Sistemleri bölümü Veri Tabanı Yönetim Sistemleri dersi final projesi kapsamında geliştirilmiştir.
 
-![Hoş Geldiniz](Screenshots/Hosgeldiniz.png)
+![Hoş Geldiniz](Screenshots/HosgeldinizEkrani.png)
 
 ## 🎯 Projenin Amacı
 
