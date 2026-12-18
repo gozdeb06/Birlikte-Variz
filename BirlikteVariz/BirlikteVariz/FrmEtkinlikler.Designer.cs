@@ -339,6 +339,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(240)))), ((int)(((byte)(250)))));
             this.ClientSize = new System.Drawing.Size(792, 720);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.MaximizeBox = false;
+            this.MaximumSize = new System.Drawing.Size(808, 760);
             this.Controls.Add(this.lblKayitliEtkinlikler);
             this.Controls.Add(this.dgvEtkinlikler);
             this.Controls.Add(this.btnEtkinlikSil);

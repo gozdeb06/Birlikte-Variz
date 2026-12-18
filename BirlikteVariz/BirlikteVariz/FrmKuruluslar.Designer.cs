@@ -316,6 +316,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(240)))), ((int)(((byte)(250)))));
             this.ClientSize = new System.Drawing.Size(993, 712);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.MaximumSize = new System.Drawing.Size(1009, 752);
             this.Controls.Add(this.dgvKuruluslar);
             this.Controls.Add(this.lblKayitliKuruluslar);
             this.Controls.Add(this.btnKurulusSil);
